@@ -471,7 +471,7 @@ function fill(id, files, alts){
   /* ---------- Leque — Vitrine ---------- */
   var lequeFotos = [];
   for (var lf = 0; lf < 12; lf++){
-    lequeFotos.push([("foto_" + ("0" + (lf + 1)).slice(-2) + ".jpg"), alts[lf]]);
+    lequeFotos.push([FOTO[lf + 1], alts[lf]]);
   }
   var lequeStage = document.getElementById("lequeStage");
   var lequeCards = [];
